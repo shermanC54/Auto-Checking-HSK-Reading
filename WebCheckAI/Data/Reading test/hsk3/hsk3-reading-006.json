@@ -1,0 +1,91 @@
+{
+  "id": "hsk3-reading-006",
+  "level": 3,
+  "title": "一次快乐的旅行",
+  "content": "去年秋天，我去北方看我的老朋友小李。因为我以前没有去过那个城市，所以我心里非常高兴。我准备了很长时间。我发现那里比我住的地方大得多，天气也更冷，但是我非常喜欢那里的环境。\n\n第一天早上，小李带我去一家有名的饭馆吃饭。他认为那是那里最好吃的菜。我觉得他说得很对，味道真的好极了。下午，我们去看了看附近的公园。\n\n第二天，我们决定去爬山。去那座山有点儿远。我们先坐地铁，然后坐公共汽车，最后走了很长一段路才到。山上的人非常多。我们在山上照了很多照片，还一起聊了以前的大学生活。虽然走了一天很累，但是看到那么漂亮的风景，大家都很快乐。\n\n离开前，我给小李买了一个礼物，谢谢他对我的照顾。我觉得这次旅行非常有意思。旅行不但能让人看到不一样的风景，而且能让人认识新朋友。我打算以后每年都去旅游。",
+  "audioUrl": "/audio/hsk3-reading-006.mp3",
+  "focusWords": [
+    "发现",
+    "环境",
+    "有名",
+    "决定",
+    "风景",
+    "照顾",
+    "礼物",
+    "打算"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "作者去北方旅游时为什么非常高兴？",
+      "options": [
+        "因为他买到了很多新衣服",
+        "因为他以前没有去过那个城市",
+        "因为那里的天气非常冷",
+        "因为他想去那里上大学"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong đoạn đầu có câu “因为我以前没有去过那个城市，所以我心里非常高兴”. Do đó, tác giả vui vì chưa từng đến thành phố này trước đây."
+    },
+    {
+      "type": "detail",
+      "question": "第一天早上他们做了什么？",
+      "options": [
+        "去了附近的公园",
+        "一起去了很远的山上",
+        "去了一家有名的饭馆吃饭",
+        "去了超市买礼物"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đoạn hai có viết “第一天早上，小李带我去一家有名的饭馆吃饭”. Điều này cho thấy họ đã đi ăn ở một nhà hàng nổi tiếng."
+    },
+    {
+      "type": "detail",
+      "question": "他们是怎么去爬山的？",
+      "options": [
+        "先坐出租车，然后走了一段路",
+        "一直坐公共汽车去",
+        "先坐地铁，然后坐公共汽车，最后走路",
+        "坐小李的汽车去的"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đoạn ba nêu rõ trình tự “我们先坐地铁，然后坐公共汽车，最后走了很长一段路才到”. Phương án C miêu tả chính xác nhất hành trình đi lại này."
+    },
+    {
+      "type": "vocabulary",
+      "question": "“照顾”在文章中最接近哪个意思？",
+      "options": [
+        "关心和帮助",
+        "请客吃饭",
+        "买很多东西",
+        "一起去运动"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu “谢谢他对我的照顾” thể hiện sự biết ơn vì được quan tâm trong chuyến đi. Từ “照顾” có nghĩa là quan tâm, chăm lo và giúp đỡ."
+    },
+    {
+      "type": "inference",
+      "question": "从文章可以看出，作者对这次旅行感觉怎么样？",
+      "options": [
+        "觉得时间太长了",
+        "觉得很累，不开心",
+        "觉得非常有意思",
+        "不喜欢吃在那里的菜"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ở đoạn cuối, tác giả khẳng định “我觉得这次旅行非常有意思”. Câu này thể hiện rõ cảm xúc vui vẻ và thấy chuyến đi rất thú vị."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要讲什么？",
+      "options": [
+        "作者以前的大学生活",
+        "怎样在北京坐公共汽车",
+        "一家非常有名的饭馆",
+        "作者去北方看朋友的旅行经历"
+      ],
+      "correctIndex": 3,
+      "explanation": "Toàn bài văn kể về quá trình tác giả “去北方看我的老朋友小李” và những trải nghiệm ăn uống, leo núi cùng nhau. Nội dung này tương ứng với phương án D."
+    }
+  ]
+}

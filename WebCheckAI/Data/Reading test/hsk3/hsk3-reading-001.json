@@ -1,0 +1,91 @@
+{
+"id": "hsk3-reading-001",
+"level": 3,
+"title": "跑步让我更健康",
+"content": "去年春天，我的身体不太好，常常生病。因为我平时不爱运动，所以我每天都觉得很累。我觉得这样下去不行，必须改变自己的生活习惯。\n\n我的好朋友小明每天都去公园跑步。他认为跑步是对身体最好的运动。他比我瘦，也比我健康得多。为了像他一样健康，我决定和他一起跑步。刚开始的时候，我跑得非常慢，一会儿就累了。小明总是帮助我，告诉我不要着急。我们先在公园慢慢地走，然后跑一小段路，最后坐在草地上休息。他常常对我说：“只要每天坚持，你的身体一定会更好。”\n\n现在，我已经跑了一年了。我不但不觉得累，而且跑得比以前快多了。上个月，我还参加了学校的跑步比赛。虽然我没拿到第一名，但是我很满意。因为跑步，我的身体变好了，我还交了很多新朋友。我真的很高兴。",
+"audioUrl": "/audio/hsk3-reading-001.mp3",
+"focusWords": [
+"习惯",
+"健康",
+"决定",
+"总是",
+"坚持",
+"参加",
+"满意",
+"比赛"
+],
+"questions": [
+{
+"type": "detail",
+"question": "作者以前的身体怎么样？",
+"options": [
+"很好",
+"不太好，常常生病",
+"比小明健康",
+"很瘦"
+],
+"correctIndex": 1,
+"explanation": "段落开头提到：“去年春天，我的身体不太好，常常生病” (Mùa xuân năm ngoái, sức khỏe của tôi không tốt lắm, thường xuyên bị ốm). Do đó đáp án B là chính xác."
+},
+{
+"type": "detail",
+"question": "作者和小明在公园是怎么运动的？",
+"options": [
+"一直跑得很快",
+"先走，然后跑，最后休息",
+"只是坐在草地上聊天",
+"每天参加跑步比赛"
+],
+"correctIndex": 1,
+"explanation": "文中写道：“我们先在公园慢慢地走，然后跑一小段路，最后坐在草地上休息” (Chúng tôi đi bộ từ từ trước, sau đó chạy một đoạn ngắn, cuối cùng ngồi nghỉ trên bãi cỏ). Đáp án B diễn tả đúng trình tự này."
+},
+{
+"type": "detail",
+"question": "上个月，作者做了什么？",
+"options": [
+"买了一双新鞋",
+"拿到了第一名",
+"去医院看病",
+"参加了跑步比赛"
+],
+"correctIndex": 3,
+"explanation": "Đoạn cuối có câu：“上个月，我还参加了学校的跑步比赛” (Tháng trước, tôi còn tham gia cuộc thi chạy bộ của trường). Vì vậy đáp án D là đúng."
+},
+{
+"type": "vocabulary",
+"question": "“满意”在文章中最接近哪个意思？",
+"options": [
+"觉得很难过",
+"觉得很累",
+"觉得不错、很高兴",
+"觉得很害怕"
+],
+"correctIndex": 2,
+"explanation": "Câu “虽然我没拿到第一名，但是我很满意” (Mặc dù không đạt giải nhất nhưng tôi rất hài lòng) cho thấy tác giả có cảm xúc tích cực. Nghĩa gần nhất của “满意” là cảm thấy tốt, vui vẻ."
+},
+{
+"type": "inference",
+"question": "从文章可以看出，小明是一个什么样的人？",
+"options": [
+"不喜欢帮助别人的人",
+"常常生病的人",
+"喜欢运动、乐于助人的人",
+"跑得很慢的人"
+],
+"correctIndex": 2,
+"explanation": "Bài viết miêu tả Tiểu Minh chạy bộ mỗi ngày và “总是帮助我，告诉我不要着急” (luôn giúp đỡ tôi, bảo tôi đừng vội). Điều này cho thấy anh ấy yêu thể thao và rất hay giúp đỡ người khác."
+},
+{
+"type": "main_idea",
+"question": "这篇文章主要讲什么？",
+"options": [
+"作者改变习惯，通过跑步变得更健康的经历",
+"如何在学校比赛中拿到第一名",
+"怎样在公园里交朋友",
+"小明的工作和生活"
+],
+"correctIndex": 0,
+"explanation": "Toàn bộ bài viết kể về quá trình tác giả quyết định đi chạy bộ và kết quả là sức khỏe “变好了” (trở nên tốt hơn). Phương án A khái quát đầy đủ và chính xác nhất nội dung này."
+}
+]
+}

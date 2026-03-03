@@ -1,0 +1,91 @@
+{
+  "id": "hsk3-reading-005",
+  "level": 3,
+  "title": "热心的新邻居",
+  "content": "上个月，我搬到了一个新的地方。因为新家离我以前住的城市很远，所以我在这儿没有朋友。上个周末，我打算打扫一下房间。打扫的时候，我发现家里的旧冰箱坏了，不能用了。我觉得很着急，因为里面还有很多买好的水果和菜。\n\n这个时候，我的新邻居李阿姨来我家看我。她觉得我一个人刚搬来，可能需要帮忙。我把冰箱的问题告诉了她。李阿姨非常热情，她认为这只是个小问题，很容易解决。她先帮我把水果和菜放在她家的冰箱里，然后用她的手机帮我找了一个修冰箱的人，最后还请我去她家吃午饭。她做的菜比外面饭馆的更干净，也更好吃。\n\n下午，修冰箱的人来了，很快就把我的冰箱修好了。这次搬家让我认识了一位好邻居。虽然刚开始遇到了一些问题，但是有李阿姨的帮忙，问题很快就解决了。其实，认识新朋友是搬家最快乐的事情。希望以后我也能帮她做点儿什么。",
+  "audioUrl": "/audio/hsk3-reading-005.mp3",
+  "focusWords": [
+    "搬",
+    "打算",
+    "打扫",
+    "着急",
+    "邻居",
+    "帮忙",
+    "热情",
+    "其实"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "发现冰箱坏了以后，作者为什么很着急？",
+      "options": [
+        "因为里面有很多买好的水果和菜",
+        "因为她没有钱买新冰箱",
+        "因为李阿姨要来她家吃饭",
+        "因为她想喝冰水"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong đoạn 1 có câu “我觉得很着急，因为里面还有很多买好的水果和菜”. Do đó, tác giả lo lắng vì trong tủ lạnh còn nhiều đồ ăn."
+    },
+    {
+      "type": "detail",
+      "question": "李阿姨先帮作者做了什么？",
+      "options": [
+        "找修冰箱的人",
+        "把水果和菜放在自己家的冰箱里",
+        "请作者吃午饭",
+        "帮作者打扫房间"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đoạn 2 nêu rõ trình tự “她先帮我把水果和菜放在她家的冰箱里” (Dì Lý giúp tôi cất trái cây và rau vào tủ lạnh nhà dì ấy trước). Vì vậy phương án B là chính xác."
+    },
+    {
+      "type": "detail",
+      "question": "作者觉得李阿姨做的菜怎么样？",
+      "options": [
+        "不太好吃",
+        "比较贵",
+        "比饭馆的更干净、更好吃",
+        "做得很慢"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đoạn 2 có câu “她做的菜比外面饭馆的更干净，也更好吃”. Điều này cho thấy tác giả đánh giá món ăn dì Lý nấu rất ngon và sạch sẽ."
+    },
+    {
+      "type": "vocabulary",
+      "question": "“热情”在文章中最接近哪个意思？",
+      "options": [
+        "对人很好、很愿意帮忙",
+        "工作很忙碌",
+        "跑得非常快",
+        "常常生气"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu “李阿姨非常热情” kết hợp với loạt hành động giúp đỡ sau đó cho thấy dì Lý rất tốt bụng. Từ “热情” có nghĩa là nhiệt tình, tương đương với đáp án A."
+    },
+    {
+      "type": "inference",
+      "question": "从文章可以看出，作者现在的心情怎么样？",
+      "options": [
+        "非常难过",
+        "很着急",
+        "非常高兴",
+        "想马上搬走"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cuối bài tác giả viết “其实，认识新朋友是搬家最快乐的事情”. Câu này thể hiện rõ cảm xúc vui vẻ và tích cực của tác giả lúc này."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要讲什么？",
+      "options": [
+        "怎么自己修旧冰箱",
+        "作者搬家后遇到一位好邻居",
+        "怎样在网上买便宜的水果",
+        "李阿姨喜欢做菜的故事"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toàn bài kể về sự cố khi chuyển nhà và việc tác giả nhận được sự giúp đỡ từ người hàng xóm mới. Đáp án B khái quát đầy đủ nhất nội dung câu chuyện này."
+    }
+  ]
+}

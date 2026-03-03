@@ -1,0 +1,91 @@
+{
+  "id": "hsk3_08",
+  "level": 3,
+  "title": "周末去爬山",
+  "content": "上个星期天，公司让大家一起去爬山。因为我平时工作很忙，很少去外面锻炼身体，所以我爬得非常慢。刚开始的时候，我觉得比较轻松，还能一边走一边和同事聊天儿。可是走了一个小时以后，我就累得走不动了。\n\n我的同事大卫一直走在我的旁边。他平时很爱运动，所以他爬得比我快得多，也比我轻松。他发现我那么累，就过来帮我拿包。大卫告诉我，爬山的时候不能着急。我们先在树下坐十分钟，然后喝了一点儿水，最后再慢慢地往上走。\n\n我们下午两点才爬到山上。在山上往下看，风景漂亮极了，大家都在照相。大卫认为多爬山对身体很好，可以让人更健康。我也觉得这次爬山是个很好的选择。虽然身体很累，但是心里非常高兴。我打算以后每个周末都去运动，希望变得像大卫一样健康。",
+  "audioUrl": "/audio/hsk3_08.mp3",
+  "focusWords": [
+    "爬山",
+    "锻炼",
+    "轻松",
+    "聊天儿",
+    "发现",
+    "着急",
+    "选择",
+    "打算"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "刚开始爬山的时候，作者觉得怎么样？",
+      "options": [
+        "非常累",
+        "比较轻松",
+        "有点儿着急",
+        "觉得走不动了"
+      ],
+      "correctIndex": 1,
+      "explanation": "文中写道：“刚开始的时候，我觉得比较轻松” (Lúc mới bắt đầu, tôi cảm thấy khá thoải mái). Do đó đáp án B là chính xác."
+    },
+    {
+      "type": "detail",
+      "question": "大卫看到作者很累，他做了什么？",
+      "options": [
+        "自己一个人往上爬",
+        "帮作者拿包",
+        "让作者早点儿回家",
+        "去买了一些水"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong bài có viết：“他发现我那么累，就过来帮我拿包” (Anh ấy thấy tôi mệt như vậy, liền qua giúp tôi cầm túi). Vì vậy hành động của Đại Vệ là giúp mang đồ."
+    },
+    {
+      "type": "detail",
+      "question": "大卫和作者是怎么休息的？",
+      "options": [
+        "先喝水，然后坐在树下",
+        "先坐在树下，然后喝水",
+        "一直坐在山上聊天儿",
+        "一边喝水一边照相"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đoạn 2 chỉ rõ trình tự：“我们先在树下坐十分钟，然后喝了一点儿水” (Chúng tôi ngồi dưới gốc cây mười phút trước, sau đó uống một chút nước). Đáp án B diễn tả đúng thứ tự này."
+    },
+    {
+      "type": "vocabulary",
+      "question": "“打算”在文章中最接近哪个意思？",
+      "options": [
+        "准备、计划去做",
+        "忘记怎么做",
+        "不愿意去做",
+        "已经做完了"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cuối bài tác giả viết：“我打算以后每个周末都去运动” (Tôi dự định sau này mỗi cuối tuần đều đi tập thể thao). Từ “打算” mang ý nghĩa là lên kế hoạch, chuẩn bị làm việc gì đó."
+    },
+    {
+      "type": "inference",
+      "question": "从文章可以看出，大卫是一个什么样的人？",
+      "options": [
+        "不爱运动的人",
+        "身体不好的人",
+        "热心帮助别人的人",
+        "爬山很慢的人"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bài miêu tả Đại Vệ đi cùng, thấy tác giả mệt liền “过来帮我拿包” (qua giúp tôi cầm túi) và kiên nhẫn chia sẻ kinh nghiệm. Điều này cho thấy anh ấy là người nhiệt tình giúp đỡ người khác."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要讲什么？",
+      "options": [
+        "作者在公司的工作情况",
+        "爬山让作者非常难过",
+        "同事大卫的特别爱好",
+        "一次爬山的经历和作者的改变"
+      ],
+      "correctIndex": 3,
+      "explanation": "Toàn bài kể về trải nghiệm leo núi và sự thay đổi tích cực ở đoạn cuối: “我打算以后每个周末都去运动” (Tôi dự định mỗi cuối tuần đều đi vận động). Phương án D thâu tóm chính xác nội dung này."
+    }
+  ]
+}

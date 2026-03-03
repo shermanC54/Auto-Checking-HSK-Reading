@@ -1,0 +1,105 @@
+{
+  "id": "hsk4_reading_001",
+  "level": 4,
+  "title": "在大城市找一个“家”",
+  "content": "大学毕业后，很多年轻人开始在大城市租房子住。找一个合适的房子从来不是一件容易的事情。有的人喜欢住在离公司近的地方，为了每天早上可以多睡一会儿；有的人则更关心房子的价格，希望能少花一点儿钱。\n\n由于市中心的房子价格实在太高，因此很多刚工作的年轻人只能选择租在离公司比较远的地方。每天早晚，他们需要坐一个多小时的地铁或者公共汽车去上班。虽然每天在路上的时间很长，但是这样每个月可以省下不少钱，让他们能买自己喜欢的东西，或者和朋友去别的地方旅游。\n\n除了价格和距离，房子周围的环境也非常重要。一个好房子不仅应该干净安静，而且附近最好有大超市和体育馆。只要有方便的生活条件，大家下班以后就能买到新鲜的水果，周末也可以去散步或者锻炼身体。如果邻居很热情，平时还可以互相帮忙，这会让一个人在外面生活的人觉得心里很暖和。\n\n在我看来，租的房子是大还是小并没有那么重要，最重要的是住得舒服。因为每天在公司上班已经非常辛苦了，所以家必须是一个能让人好好休息和放松的地方。我建议大家在找房子的时候，一定要多花点儿时间去比较不同的选择。认真看看周围的环境，找到一个真正适合自己的地方，我们的生活才会更加开心。",
+  "audioUrl": "/audio/hsk4_reading_001.mp3",
+  "focusWords": [
+    "合适",
+    "价格",
+    "实在",
+    "距离",
+    "新鲜",
+    "热情",
+    "辛苦",
+    "放松",
+    "建议",
+    "真正"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "有些年轻人为什么要住在离公司近的地方？",
+      "options": [
+        "为了每天能多睡一会儿",
+        "为了买东西更便宜",
+        "因为那里的风景很美",
+        "因为不想坐公共汽车"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "type": "detail",
+      "question": "根据文章，住得离公司远有什么好处？",
+      "options": [
+        "每天不用坐地铁",
+        "可以省下不少钱",
+        "离体育馆非常近",
+        "邻居一定会更热情"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "type": "detail",
+      "question": "除了价格和距离，租房时还应该注意什么？",
+      "options": [
+        "房子的颜色",
+        "房东的年龄",
+        "房子周围的环境",
+        "公司的具体位置"
+      ],
+      "correctIndex": 2,
+      "explanation": ""
+    },
+    {
+      "type": "vocabulary",
+      "question": "文章中提到“心里很暖和”，最可能表达什么感觉？",
+      "options": [
+        "天气非常热",
+        "穿的衣服很多",
+        "心里觉得很感动、很舒服",
+        "房子里的温度很高"
+      ],
+      "correctIndex": 2,
+      "explanation": ""
+    },
+    {
+      "type": "inference",
+      "question": "从文章中可以推断出，刚工作的年轻人……",
+      "options": [
+        "都有很多钱买大房子",
+        "都不喜欢大城市的交通",
+        "租房时需要考虑很多现实问题",
+        "每天下班后都会去体育馆"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đoạn văn miêu tả những người trẻ mới đi làm phải cân nhắc về giá cả, khoảng cách và môi trường khi thuê nhà. Điều này cho thấy họ phải đối mặt và suy nghĩ đến nhiều vấn đề thực tế."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要谈论什么？",
+      "options": [
+        "为什么地铁总是很慢",
+        "年轻人应该怎么去旅游",
+        "在大城市租房子的情况和建议",
+        "怎么在公司里好好工作"
+      ],
+      "correctIndex": 2,
+      "explanation": "Toàn bộ bài viết nói về những ưu nhược điểm khi thuê nhà ở thành phố lớn và đưa ra lời khuyên. Do đó, chủ đề chính là tình hình và gợi ý về việc thuê nhà."
+    },
+    {
+      "type": "author_attitude",
+      "question": "对于“租很小的房子”，作者的态度是什么？",
+      "options": [
+        "觉得完全不能接受",
+        "认为只要住得舒服就可以",
+        "觉得小房子总是比大房子好",
+        "感到非常生气"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tác giả nêu rõ quan điểm rằng nhà thuê lớn hay nhỏ không quan trọng bằng việc ở thoải mái. Do vậy, tác giả hoàn toàn chấp nhận việc thuê nhà nhỏ miễn là nó mang lại cảm giác dễ chịu."
+    }
+  ]
+}

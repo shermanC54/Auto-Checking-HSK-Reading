@@ -1,0 +1,13 @@
+{
+    "root": ".",
+    "venvPath": ".",
+    "extraPaths": [
+        "."
+    ],
+    "reportMissingImports": false,
+    "pythonVersion": "3.14",
+    "include": [
+        "app",
+        "tests"
+    ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "hsk3-reading-003",
+  "level": 3,
+  "title": "教奶奶用新手机",
+  "content": "我奶奶今年七十岁了。她以前总是用一个旧手机。因为那个手机的字很小，所以她看短信的时候常常觉得很困难，也不喜欢用手机。\n\n上个月奶奶过生日，我决定给她买一个新手机。新手机的字比旧手机大得多，声音也更大，老人用非常方便。每天吃完晚饭，我都会花半个小时教奶奶怎么用新手机。我先教她怎么接电话，然后教她怎么照相，最后教她怎么上网看新闻。因为老人学习新东西不太容易，所以我教得非常慢。只要她遇到不明白的地方，我就会再慢慢地给她讲两遍。奶奶学习的时候非常认真。\n\n两个星期以后，奶奶终于学会了。她认为新手机非常方便，现在每天都用手机给老朋友发照片、聊天儿，有时候还会自己听音乐。我觉得，花时间陪家人是最重要的事情。看到奶奶现在那么高兴，我也非常快乐。我希望她每天都健康。",
+  "audioUrl": "/audio/hsk3-reading-003.mp3",
+  "focusWords": [
+    "总是",
+    "旧",
+    "决定",
+    "遇到",
+    "认真",
+    "终于",
+    "聊天儿",
+    "重要"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "奶奶以前为什么不喜欢用手机？",
+      "options": [
+        "因为字很小",
+        "因为没有朋友",
+        "因为她不会接电话",
+        "因为手机声音太大"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đoạn đầu có câu “因为那个手机的字很小... 也不喜欢用手机” (Bởi vì chữ của chiếc điện thoại đó rất nhỏ... nên cũng không thích dùng). Do đó đáp án A là chính xác."
+    },
+    {
+      "type": "detail",
+      "question": "每天吃完晚饭，作者先教奶奶做什么？",
+      "options": [
+        "听音乐",
+        "上网看新闻",
+        "照相",
+        "接电话"
+      ],
+      "correctIndex": 3,
+      "explanation": "Trong bài có câu “我先教她怎么接电话，然后教她怎么照相” (Tôi dạy bà cách nghe điện thoại trước, sau đó dạy bà cách chụp ảnh). Vì vậy việc đầu tiên tác giả làm là dạy nghe điện thoại."
+    },
+    {
+      "type": "detail",
+      "question": "奶奶学会用新手机用了多长时间？",
+      "options": [
+        "一个月",
+        "两个星期",
+        "半个小时",
+        "两天"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đầu đoạn 3 có viết “两个星期以后，奶奶终于学会了” (Hai tuần sau, bà nội cuối cùng cũng học được rồi). Vậy bà nội đã dành ra hai tuần để học."
+    },
+    {
+      "type": "vocabulary",
+      "question": "“遇到”在文章中最接近哪个意思？",
+      "options": [
+        "碰到、发现",
+        "忘记",
+        "解决",
+        "害怕"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu “只要她遇到不明白的地方” (Chỉ cần bà gặp phải chỗ không hiểu) mang ý nghĩa bắt gặp một vấn đề nào đó. Từ đồng nghĩa sát nhất với “遇到” trong trường hợp này là “碰到” (gặp phải)."
+    },
+    {
+      "type": "inference",
+      "question": "从文章可以看出，作者对奶奶怎么样？",
+      "options": [
+        "觉得教她太累了",
+        "很有耐心，也很爱她",
+        "不喜欢花时间陪她",
+        "希望她自己学习"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tác giả nói “只要她遇到不明白的地方，我就会再慢慢地给她讲两遍” (chỉ cần bà gặp chỗ không hiểu, tôi sẽ từ từ giảng lại hai lần). Hành động này cho thấy tác giả rất kiên nhẫn và yêu thương bà của mình."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要讲什么？",
+      "options": [
+        "作者给奶奶买新手机并教她怎么用",
+        "老人上网看新闻的办法",
+        "怎样在网上买便宜的手机",
+        "奶奶和老朋友聊天儿的故事"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toàn bài kể về việc tác giả “决定给她买一个新手机” (quyết định mua cho bà một chiếc điện thoại mới) và quá trình nhẫn nại dạy bà sử dụng. Đáp án A tóm tắt trọn vẹn và chính xác nhất nội dung này."
+    }
+  ]
+}

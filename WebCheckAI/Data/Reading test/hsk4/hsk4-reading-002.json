@@ -1,0 +1,105 @@
+{
+  "id": "hsk4-reading-002",
+  "level": 4,
+  "title": "办公室里的友谊",
+  "content": "大学毕业以后，我进了一家大公司工作。刚开始的时候，我对办公室里的一切都很陌生。同事们每天都有很多事情要做，非常忙，几乎没有时间和我说话。那时候，我感到非常孤单，甚至有点儿想放弃这份工作。由于我的性格比较害羞，因此不敢主动去和他们聊天，每天下班就直接回家。\n\n有一天，老板让我完成一个很着急的任务，要求下午必须交。可是我对工作内容不熟悉，完全不知道该怎么做。就在我着急得快要哭出来的时候，坐在旁边的一位老同事主动走过来帮忙。他不仅一步步地教我怎么做，而且还给了我很多好建议。\n\n从那天起，我发现同事们其实都很友好。虽然他们平时看起来很严肃，但是如果遇到困难，他们都愿意停下来帮你。后来，我也开始主动帮助别人，比如帮大家打印材料。慢慢地，周末时我们会一起去爬山、打网球，或者去附近的饭馆吃饭。我们的关系越来越好，大家互相照顾，我的工作也越来越顺利。\n\n在我看来，好的同事关系对工作非常重要。只要你用心去和别人交流，就一定能交到真正的朋友。现在，我每天都开开心心地去上班。这份工作带给我的，不仅是每个月的工资，还有一份美好的友谊。我希望能和他们一直努力下去。",
+  "audioUrl": "/audio/hsk4-reading-002.mp3",
+  "focusWords": [
+    "陌生",
+    "孤单",
+    "甚至",
+    "放弃",
+    "害羞",
+    "主动",
+    "任务",
+    "严肃",
+    "顺利",
+    "交流"
+  ],
+  "questions": [
+    {
+      "type": "detail",
+      "question": "刚进公司的时候，作者为什么不敢和同事聊天？",
+      "options": [
+        "因为大家都在说话。",
+        "因为他的性格比较害羞。",
+        "因为老板在办公室里。",
+        "因为他不喜欢他的同事。"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tác giả không dám chủ động nói chuyện do tính cách nhút nhát, được giải thích ở câu \"由于我的性格比较害羞，因此不敢主动去和他们聊天...\". Vì vậy, tính cách nhút nhát là đáp án đúng."
+    },
+    {
+      "type": "detail",
+      "question": "老同事是怎么帮助作者的？",
+      "options": [
+        "帮他把工作做完了。",
+        "教他怎么做并给了建议。",
+        "帮他打印了很多材料。",
+        "请他去饭馆吃了一顿饭。"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong bài có viết người đồng nghiệp cũ \"不仅一步步地教我怎么做，而且还给了我很多好建议\". Tức là người này đã hướng dẫn từng bước và đưa ra lời khuyên hữu ích."
+    },
+    {
+      "type": "detail",
+      "question": "周末的时候，作者和同事们不会做什么？",
+      "options": [
+        "去爬山",
+        "一起去买东西",
+        "去饭馆吃饭",
+        "打网球"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đoạn văn liệt kê các hoạt động cuối tuần: \"周末时我们会一起去爬山、打网球，或者去附近的饭馆吃饭\". Việc cùng nhau đi mua sắm không hề được nhắc đến trong bài."
+    },
+    {
+      "type": "vocabulary",
+      "question": "文中的“主动”最可能是什么意思？",
+      "options": [
+        "等别人来找你。",
+        "非常害怕和担心。",
+        "自己先去做某件事。",
+        "常常感到很孤单。"
+      ],
+      "correctIndex": 2,
+      "explanation": "Từ \"主动\" xuất hiện trong câu \"坐在旁边的一位老同事主动走过来帮忙\", mang nghĩa là tự mình hành động trước. Trong trường hợp này là tự bước tới để giúp đỡ người khác."
+    },
+    {
+      "type": "inference",
+      "question": "关于作者现在的状态，可以知道什么？",
+      "options": [
+        "他打算换一份新工作。",
+        "他很享受现在的工作环境。",
+        "他对每个月的工资不满意。",
+        "他觉得自己还需要老同事的帮助。"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tác giả viết \"现在，我每天都开开心心地去上班\", cho thấy hiện tại anh ấy rất vui vẻ đi làm. Từ đó có thể suy ra anh ấy đang tận hưởng và hài lòng với môi trường làm việc hiện tại."
+    },
+    {
+      "type": "main_idea",
+      "question": "这篇文章主要讲了什么？",
+      "options": [
+        "怎样在公司里得到更多的工资。",
+        "为什么老同事比新同事好。",
+        "作者第一天上班学到的知识。",
+        "作者在工作中和同事建立友谊的过程。"
+      ],
+      "correctIndex": 3,
+      "explanation": "Toàn bộ bài văn kể về quá trình tác giả từ lúc xa lạ, nhút nhát đến khi thân thiết với các đồng nghiệp. Do đó, quá trình xây dựng tình bạn nơi công sở chính là ý chính của bài."
+    },
+    {
+      "type": "author_attitude",
+      "question": "作者对“同事关系”的看法是什么？",
+      "options": [
+        "同事之间不可能成为真正的朋友。",
+        "好的同事关系对工作有很大帮助。",
+        "和同事交流会浪费很多工作时间。",
+        "只有性格外向的人才能和同事做好朋友。"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tác giả nhấn mạnh quan điểm của mình ở đoạn cuối \"在我看来，好的同事关系对工作非常重要\". Điều này cho thấy tác giả tin rằng mối quan hệ đồng nghiệp tốt sẽ hỗ trợ rất nhiều cho công việc."
+    }
+  ]
+}
